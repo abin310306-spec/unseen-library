@@ -70,8 +70,12 @@ export default function DetailPanel({ lib, row, topic, onClose, onFollow }) {
               <span className={`basis basis--${row.conn.basis}`}>{BASIS_LABEL[row.conn.basis]}</span>
               <span className="why__kind mono">{KIND_LABEL[row.conn.kind]}</span>
               <span className="why__hint">
-                {BASIS_HINT[row.conn.basis]}
-                {row.conn.provenance?.source_checked === false && ' Tautan sumbernya belum dibuka kurator.'}
+                {row.conn.provenance?.evidence === 'wikipedia-link'
+                  ? `${row.conn.provenance.evidence_note}`
+                  : BASIS_HINT[row.conn.basis]}
+                {row.conn.provenance?.source_checked === false &&
+                  row.conn.provenance?.evidence !== 'wikipedia-link' &&
+                  ' Tautan sumbernya belum dibuka kurator.'}
               </span>
               {row.conn.source_url && (
                 <a href={row.conn.source_url} target="_blank" rel="noopener noreferrer" className="link-arrow">

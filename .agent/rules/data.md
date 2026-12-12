@@ -6,9 +6,9 @@ description: Skema dataset dan model trail
 
 # Data
 
-Skema `discoveries.json` (v0.2-draft, tetap membaca v0.1):
+Skema `discoveries.json` (v0.3-draft, tetap membaca v0.1 dan v0.2):
 - `items[]`: `id` (slug stabil), `title`, `summary`, `category`, `tags[]`, `aliases[]?` (kata kunci tambahan untuk pencarian, boleh Inggris), `sources[]` (`title`, `url`, `publisher`, `kind`, `authors?`, `year?`, `supports`, `checked_on` atau `null` kalau tautan belum dibuka), `related_items[]`, `provenance` (`sources_checked: false` untuk item yang sumbernya belum dibuka).
-- `connections[]`: `id`, `from`, `to` (dibaca dua arah), `kind` (`near` | `unexpected`), `basis` (`sourced` | `interpretive`), `reason`, `source_url?` (wajib kalau sourced), `provenance` (`source_checked: false` kalau tautan sumber belum dibuka).
+- `connections[]`: `id`, `from`, `to` (dibaca dua arah), `kind` (`near` | `unexpected`), `basis` (`sourced` | `interpretive`), `reason`, `source_url?` (wajib kalau sourced), `provenance` (`source_checked: false` kalau tautan sumber belum dibuka; `evidence: "wikipedia-link"` + `evidence_note` kalau basis sourced berasal dari tautan antarartikel Wikipedia, bukan dari kalimat sumber).
 - Alasan koneksi ada di record connection, bukan di item.
 
 Aturan:

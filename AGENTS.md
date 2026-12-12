@@ -46,7 +46,7 @@ npm run preview  # http://localhost:4173, cek hasil build
 
 | Path | Isi |
 |---|---|
-| `public/data/discoveries.json` | Dataset v0.2: 162 item, 508 koneksi (40 item v0.1 sumbernya sudah dibuka; 122 item v0.2 belum) |
+| `public/data/discoveries.json` | Dataset v0.3: 509 item, 1658 koneksi. Semua URL Wikipedia sudah dicek ada (40 item v0.1 dibuka manual, sisanya dicek otomatis lewat API Wikipedia 2026-12-12) |
 | `src/data.js` | Muat JSON, bangun graf, `discover()` memilih 1 Unexpected + 5 dekat lewat BFS. Pencarian lokal: `search()` (toleran aksen, imbuhan, awalan, salah ketik, sinonim ID/EN, field `aliases`), `suggest()` untuk saran saat mengetik, `nearest()` yang selalu mengembalikan topik |
 | `src/wiki.js` | Fallback Wikipedia (id lalu en), cache localStorage 7 hari (`unseen-library:wiki-cache:v1`), pesan galat offline/sibuk/jaringan |
 | `src/components/WikiPage.jsx` | Rute `#/wiki/<lang>/<judul>`: kutipan pembuka artikel, sumber, artikel mirip (morelike), topik kurasi terdekat |
@@ -78,7 +78,8 @@ Sebelum melapor selesai, jalankan workflow `/cek-sebelum-lapor`:
 ## Masalah data yang sudah diketahui
 
 - Setiap item punya minimal 4 koneksi langsung (rata-rata 6,3). Beberapa item belum punya koneksi Unexpected langsung, jadi Unexpected diambil dari 2 langkah.
-- 122 item v0.2: URL Wikipedia ditulis tanpa dibuka (`checked_on: null`, `provenance.sources_checked: false`). UI menampilkan "Tautan belum dibuka kurator". Koneksi bersumber v0.2 punya `provenance.source_checked: false`.
+- Item v0.2 dan v0.3: URL Wikipedia dicek otomatis (judul ada, redirect diikuti, `provenance.link_check`). Isi ringkasan belum dicocokkan kurator dengan artikelnya.
+- Koneksi v0.3 berlabel Bersumber berasal dari bukti tautan: artikel Wikipedia salah satu topik menautkan ke artikel pasangannya (`provenance.evidence: "wikipedia-link"`, `evidence_note` tampil di Detail). Alasan yang berupa analogi tetap Tafsiran walau ada tautan. Koneksi bersumber v0.2 punya `provenance.source_checked: false`.
 - Field `sources[].supports` masih berbahasa Inggris, jadi sengaja tidak ditampilkan.
-- Kategori masih teks bebas (sekitar 45 label untuk 162 item). Usulan daftar tetap ~8 kategori belum disetujui.
+- Kategori masih teks bebas (sekitar 54 label untuk 509 item). Usulan daftar tetap ~8 kategori belum disetujui.
 - Semua ringkasan dan alasan koneksi ditulis AI dan berstatus `needs_human_review`. UI wajib menampilkan status ini.
