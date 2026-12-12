@@ -2,7 +2,7 @@
   "schema_version": "0.2-draft",
   "language": "id",
   "generated_on": "2026-12-10",
-  "notes": "Sampel terkurasi untuk The Unseen Library. Item v0.1 (40 pertama): setiap URL sumber dibuka pada tanggal yang tercantum. Item v0.2 (provenance.added_in = 0.2): URL Wikipedia ditulis dari ingatan dan BELUM dibuka (checked_on null, sources_checked false); koneksi bersumber di v0.2 punya provenance.source_checked false. Semua ringkasan dan alasan koneksi ditulis AI dan perlu ditinjau manusia. Field aliases berisi kata kunci tambahan (termasuk Inggris) untuk pencarian.",
+  "notes": "Sampel terkurasi untuk The Unseen Library. Item v0.1 (40 pertama): setiap URL sumber dibuka pada tanggal yang tercantum. Item v0.2 (provenance.added_in = 0.2): URL Wikipedia ditulis dari ingatan dan BELUM dibuka (checked_on null, sources_checked false); koneksi bersumber di v0.2 punya provenance.source_checked false. Semua ringkasan dan alasan koneksi ditulis AI dan perlu ditinjau manusia. Field aliases berisi kata kunci tambahan (termasuk Inggris) untuk pencarian. Pembaruan 2026-12-12: semua URL Wikipedia item v0.2 dan koneksi bersumber sudah dibuka oleh Claude (bukan kurator manusia; ditandai sources_checked_by/source_checked_by = claude). 3 URL diperbaiki. Koneksi yang sumbernya tidak mendukung alasannya tetap source_checked false. Daftar klaim ringkasan yang tidak didukung sumber ada di docs/cek-sumber-2026-12-12.md.",
   "items": [
     {
       "id": "physarum",
@@ -1720,8 +1720,8 @@
           "url": "https://en.wikipedia.org/wiki/Waggle_dance",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Figure-eight dance encoding direction (sun angle) and distance (waggle duration); von Frisch",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -1734,8 +1734,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -1760,8 +1761,8 @@
           "url": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Two-thirds of octopus neurons in arms; jar opening, tank escapes, coconut-shell shelters",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -1775,8 +1776,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -1800,8 +1802,8 @@
           "url": "https://en.wikipedia.org/wiki/Lotus_effect",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Waxy papillae, self-cleaning water droplets, and use in paints, glass, textiles",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -1816,8 +1818,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -1841,8 +1844,8 @@
           "url": "https://en.wikipedia.org/wiki/Velcro",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "De Mestral's burdock-burr invention story and hook-and-loop fastener",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -1854,8 +1857,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -1879,8 +1883,8 @@
           "url": "https://en.wikipedia.org/wiki/Gecko_feet",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Setae and spatulae on toe pads; van der Waals adhesion summed over contacts",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -1892,8 +1896,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -1918,8 +1923,8 @@
           "url": "https://en.wikipedia.org/wiki/Bioluminescence",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Luciferin-based light in fireflies, fish, fungi; uses for luring prey, mates, counterillumination",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -1933,8 +1938,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -1958,8 +1964,8 @@
           "url": "https://en.wikipedia.org/wiki/Tardigrade",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Size, moss habitat, tun state resistance, 2007 FOTON-M3 space exposure survival",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -1973,8 +1979,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -1999,8 +2006,8 @@
           "url": "https://en.wikipedia.org/wiki/Flocking",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Emergent flocking from local rules; starlings track ~7 nearest neighbours; murmurations",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2014,8 +2021,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2040,8 +2048,8 @@
           "url": "https://en.wikipedia.org/wiki/Boids",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Reynolds' 1986 flocking algorithm, three rules, film use",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2053,8 +2061,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2079,8 +2088,8 @@
           "url": "https://en.wikipedia.org/wiki/Phyllotaxis",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Sunflower spiral counts are Fibonacci numbers; golden angle between successive leaves",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2094,8 +2103,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2120,8 +2130,8 @@
           "url": "https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Regularly spaced bare circles in Namib grassland; termite vs. water-competition theories",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2134,8 +2144,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2159,8 +2170,8 @@
           "url": "https://en.wikipedia.org/wiki/Periodical_cicadas",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "13/17-year underground life, mass emergence, prime-cycle predator-avoidance hypothesis",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2174,8 +2185,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2200,8 +2212,8 @@
           "url": "https://en.wikipedia.org/wiki/Magnetoreception",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Birds' magnetic compass and cryptochrome radical-pair hypothesis in the eye",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2216,8 +2228,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2242,8 +2255,8 @@
           "url": "https://en.wikipedia.org/wiki/Axolotl",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Habitat near Mexico City, neoteny, regeneration, critically endangered status",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2256,8 +2269,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2282,8 +2296,8 @@
           "url": "https://en.wikipedia.org/wiki/Batesian_mimicry",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Bates' Brazilian butterfly studies, harmless mimics of protected models, named after Bates",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2297,8 +2311,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2324,8 +2339,8 @@
           "url": "https://en.wikipedia.org/wiki/Rafflesia_arnoldii",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Largest single flower, Sumatra/Borneo, leafless rootless parasite, carrion-fly pollination",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2337,8 +2352,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2363,8 +2379,8 @@
           "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Largest living lizard, island range, parthenogenesis at London and Chester zoos",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2378,8 +2394,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2405,8 +2422,8 @@
           "url": "https://en.wikipedia.org/wiki/Coelacanth",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Thought extinct since end-Cretaceous; L. menadoensis recognised at Manado 1997, described 1999",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2419,8 +2436,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2445,8 +2463,8 @@
           "url": "https://en.wikipedia.org/wiki/Wallace_Line",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Wallace's 1859 faunal boundary through Lombok Strait, Asian vs Australian fauna",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2460,8 +2478,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2486,8 +2505,8 @@
           "url": "https://en.wikipedia.org/wiki/Homo_floresiensis",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "2003 Liang Bua discovery, ~1.1 m height, debate over origins",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2499,8 +2518,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2521,12 +2541,12 @@
       ],
       "sources": [
         {
-          "title": "Leang Tedongnge (Wikipedia)",
-          "url": "https://en.wikipedia.org/wiki/Leang_Tedongnge",
+          "title": "Caves in the Maros-Pangkep karst (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Caves_in_the_Maros-Pangkep_karst",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Warty pig paintings in Leang Tedongnge dated to at least 45,500 years",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2539,8 +2559,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2564,8 +2585,8 @@
           "url": "https://en.wikipedia.org/wiki/Lascaux",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1940 discovery by teenagers, 600+ animal paintings, 1963 closure, replicas Lascaux II-IV",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2578,8 +2599,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2603,8 +2625,8 @@
           "url": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Liber Abaci 1202 rabbit problem; earlier Indian work on Sanskrit prosody",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2618,8 +2640,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2644,8 +2667,8 @@
           "url": "https://en.wikipedia.org/wiki/Coastline_paradox",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Measured length grows with finer units; Mandelbrot's 1967 Britain paper",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2658,8 +2681,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2683,8 +2707,8 @@
           "url": "https://en.wikipedia.org/wiki/Mandelbrot_set",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Iterated quadratic on complex plane, infinitely detailed boundary, first drawn 1978/1980",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2699,8 +2723,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2725,8 +2750,8 @@
           "url": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Crossing each bridge once; Euler's 1736 impossibility proof founding graph theory",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2738,8 +2763,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2764,8 +2790,8 @@
           "url": "https://en.wikipedia.org/wiki/Travelling_salesman_problem",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Definition, factorial brute-force growth, use as benchmark for optimization methods",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2777,8 +2803,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2802,8 +2829,8 @@
           "url": "https://en.wikipedia.org/wiki/Voronoi_diagram",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Definition: plane partitioned into regions nearest each seed point",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2816,8 +2843,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2841,8 +2869,8 @@
           "url": "https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Conway's cellular automaton, four rules, gliders, replicators, Turing completeness",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2856,8 +2884,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2882,8 +2911,8 @@
           "url": "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1931 publication; true but unprovable statements; self-referential Gödel sentence",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2897,8 +2926,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2922,8 +2952,8 @@
           "url": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Full infinite hotel fits new guest via n to n+1; Hilbert's thought experiment",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2936,8 +2966,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -2961,8 +2992,8 @@
           "url": "https://en.wikipedia.org/wiki/M%C3%B6bius_strip",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Half-twist construction, one side, belts wearing half as fast, Escher's Möbius Band prints",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -2975,8 +3006,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3000,8 +3032,8 @@
           "url": "https://en.wikipedia.org/wiki/0",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Placeholder zeros across cultures; Brahmagupta's 7th-century rules; transmission via Islamic mathematicians",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3017,8 +3049,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3043,8 +3076,8 @@
           "url": "https://en.wikipedia.org/wiki/Quipu",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Inca knotted-cord records, positional knot values, undeciphered non-numeric content",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3059,8 +3092,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3086,8 +3120,8 @@
           "url": "https://en.wikipedia.org/wiki/Enigma_machine",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "German WWII use of Enigma; Polish break in 1932; Bletchley Park decryption",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3102,8 +3136,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3128,8 +3163,8 @@
           "url": "https://en.wikipedia.org/wiki/Turing_machine",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1936 tape-based model of computation; undecidability of Entscheidungsproblem/halting problem",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3143,8 +3178,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3169,8 +3205,8 @@
           "url": "https://en.wikipedia.org/wiki/Jacquard_machine",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1804 patent, punched-card chain enabling complex patterns, inspiration for Babbage's Analytical Engine",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3184,8 +3220,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3210,16 +3247,16 @@
           "url": "https://en.wikipedia.org/wiki/Analytical_engine",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Babbage's unbuilt general-purpose engine, punched cards, Lovelace's 1843 notes and Bernoulli algorithm",
+          "checked_on": "2026-12-12"
         },
         {
           "title": "Ada Lovelace (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/Ada_Lovelace",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Analytical Engine never built; 1843 notes, Bernoulli algorithm, music idea",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3232,8 +3269,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3258,8 +3296,8 @@
           "url": "https://en.wikipedia.org/wiki/Mechanical_Turk",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1770 chess automaton, turbaned figure, European tour, hidden chess master",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3276,8 +3314,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3302,8 +3341,8 @@
           "url": "https://en.wikipedia.org/wiki/Jaquet-Droz_automata",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Writer, draughtsman, musician automata; writer codes up to 40 letters on a wheel",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3318,8 +3357,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3344,8 +3384,8 @@
           "url": "https://en.wikipedia.org/wiki/Rosetta_Stone",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "196 BC decree in three scripts; Champollion's 1822 decipherment announcement",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3364,8 +3404,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3390,8 +3431,8 @@
           "url": "https://en.wikipedia.org/wiki/Rongorongo",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Two dozen inscribed wooden objects, undeciphered, reverse boustrophedon with 180-degree rotation",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3404,8 +3445,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3430,8 +3472,8 @@
           "url": "https://en.wikipedia.org/wiki/Phaistos_Disc",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Stamped signs, movable-type interpretation, undeciphered, authenticity doubts",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3444,8 +3486,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3470,8 +3513,8 @@
           "url": "https://en.wikipedia.org/wiki/Linear_A",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Minoan script on Crete, shared signs with Linear B, undeciphered, adapted into Linear B",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3484,8 +3527,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3510,8 +3554,8 @@
           "url": "https://en.wikipedia.org/wiki/Cuneiform",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Earliest known writing; wedge stylus pressed into clay; early accounting records; fire preservation",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3525,8 +3569,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3552,8 +3597,8 @@
           "url": "https://en.wikipedia.org/wiki/Palm-leaf_manuscript",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Use in India, Java, Bali/SE Asia; stylus incision; decay and repeated recopying",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3569,8 +3614,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3596,8 +3642,8 @@
           "url": "https://en.wikipedia.org/wiki/Javanese_script",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Abugida descended from Brahmi via Kawi; hanacaraka order and Aji Saka myth",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3610,8 +3656,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3635,8 +3682,8 @@
           "url": "https://en.wikipedia.org/wiki/Linguistic_relativity",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Sapir-Whorf hypothesis, strong version abandoned, weak effects in colour and space",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3652,8 +3699,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3677,8 +3725,8 @@
           "url": "https://en.wikipedia.org/wiki/Guugu_Yimithirr_language",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Far North Queensland language using geographic directions; cited for linguistic relativity",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3692,8 +3740,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3718,8 +3767,8 @@
           "url": "https://en.wikipedia.org/wiki/Pirah%C3%A3_language",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Amazonian language; Everett's no-numerals and no-recursion claims and the dispute",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3732,8 +3781,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3757,8 +3807,8 @@
           "url": "https://en.wikipedia.org/wiki/Nicaraguan_Sign_Language",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1977/1980 deaf schools, children-created language, growing complexity across cohorts",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3770,8 +3820,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3795,8 +3846,8 @@
           "url": "https://en.wikipedia.org/wiki/Esperanto",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Zamenhof's 1887 Unua Libro, peace goal, ~1,000-2,000 native speakers",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3808,8 +3859,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3834,8 +3886,8 @@
           "url": "https://en.wikipedia.org/wiki/Henry_Molaison",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1953 temporal lobectomy, anterograde amnesia, mirror-drawing learning without memory",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3849,8 +3901,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3874,8 +3927,8 @@
           "url": "https://en.wikipedia.org/wiki/Synesthesia",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Involuntary cross-sensory experiences, grapheme-color and sound-shape examples, test-retest consistency",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3888,8 +3941,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3914,8 +3968,8 @@
           "url": "https://en.wikipedia.org/wiki/Phantom_limb",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Phantom sensations and pain in most amputees; Ramachandran's mirror therapy reduces pain",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3930,8 +3984,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3955,8 +4010,8 @@
           "url": "https://en.wikipedia.org/wiki/McGurk_effect",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "ba/ga heard as da, persists despite awareness, automatic audiovisual integration",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -3969,8 +4024,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -3994,8 +4050,8 @@
           "url": "https://en.wikipedia.org/wiki/Change_blindness",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Failure to notice changes during flicker/interruptions; speaker swapped mid-phone-call study",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4008,8 +4064,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4034,8 +4091,8 @@
           "url": "https://en.wikipedia.org/wiki/The_dress",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "2015 viral dress photo, colour disagreement, illumination-assumption explanation",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4053,8 +4110,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4078,8 +4136,8 @@
           "url": "https://en.wikipedia.org/wiki/Checker_shadow_illusion",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Adelson's 1995 illusion; squares A and B identical brightness",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4093,8 +4151,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4118,8 +4177,8 @@
           "url": "https://en.wikipedia.org/wiki/Tritone_paradox",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Deutsch's Shepard-tone tritone pairs heard up or down, varying by language/dialect",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4132,8 +4191,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4158,8 +4218,8 @@
           "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Republic Book VII, prisoners seeing shadows, appearance versus knowledge of Forms",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4173,8 +4233,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4200,8 +4261,8 @@
           "url": "https://en.wikipedia.org/wiki/Gamelan",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Percussion ensemble, slendro/pelog tunings, Debussy at 1889 Paris Exposition",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4215,8 +4276,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4241,8 +4303,8 @@
           "url": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Cage's 1952 silent piece, ambient sounds, Harvard anechoic chamber",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4255,8 +4317,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4280,8 +4343,8 @@
           "url": "https://en.wikipedia.org/wiki/Anechoic_chamber",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Definition of anechoic chamber and absorptive walls only",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4294,8 +4357,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4320,8 +4384,8 @@
           "url": "https://en.wikipedia.org/wiki/Animal_echolocation",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Bat and toothed-whale biosonar; some blind humans echolocate with mouth sounds",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4336,8 +4400,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4357,12 +4422,12 @@
       ],
       "sources": [
         {
-          "title": "Whale song (Wikipedia)",
-          "url": "https://en.wikipedia.org/wiki/Whale_song",
+          "title": "Whale vocalization (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Whale_vocalization",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Male humpback song repeated for hours, evolving yearly, 1970 album release",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4375,8 +4440,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4401,8 +4467,8 @@
           "url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Contents (55 languages, sounds, music), Sagan committee, Pioneer plaque precedent",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4418,8 +4484,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4444,8 +4511,8 @@
           "url": "https://en.wikipedia.org/wiki/Arecibo_message",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1974 1,679-bit transmission to M13, semiprime 73x23 grid",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4458,8 +4525,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4484,8 +4552,8 @@
           "url": "https://en.wikipedia.org/wiki/Pioneer_plaque",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Gold-anodized aluminium plaques on Pioneer 10/11, nude couple, pulsar map, hydrogen unit",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4498,8 +4566,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4524,8 +4593,8 @@
           "url": "https://en.wikipedia.org/wiki/Polynesian_navigation",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Wayfinding by stars, swells, birds, wind and clouds across the Pacific",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4542,8 +4611,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4568,8 +4638,8 @@
           "url": "https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Coconut-midrib and shell charts of island-disrupted swells, memorized before voyages",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4581,8 +4651,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4607,8 +4678,8 @@
           "url": "https://en.wikipedia.org/wiki/Mercator_projection",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1569 conformal projection, straight rhumb lines, Greenland vs Africa (14x) distortion",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4621,8 +4692,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4647,16 +4719,16 @@
           "url": "https://en.wikipedia.org/wiki/Trap_street",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Fictitious map entries to catch copyists; Agloe listed",
+          "checked_on": "2026-12-12"
         },
         {
           "title": "Agloe, New York (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/Agloe,_New_York",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Agloe as fictitious copyright-trap hamlet on Esso/General Drafting maps",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4670,8 +4742,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4696,8 +4769,8 @@
           "url": "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich)",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1884 Washington conference chose Greenwich; France abstained, kept Paris meridian for decades",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4710,8 +4783,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4736,8 +4810,8 @@
           "url": "https://en.wikipedia.org/wiki/Leap_second",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "27 leap seconds 1972-2016, system anomalies/outages, 2022 CGPM decision to drop by 2035",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4749,8 +4823,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4775,8 +4850,8 @@
           "url": "https://en.wikipedia.org/wiki/Atomic_clock",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Caesium-133 definition of the SI second; gravitational redshift measured over 1 mm",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4790,8 +4865,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4816,8 +4892,8 @@
           "url": "https://en.wikipedia.org/wiki/Global_Positioning_System",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Atomic clocks, relativistic 38 microseconds/day offset, timing-based positioning",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4829,8 +4905,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4855,8 +4932,8 @@
           "url": "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "British Empire adopting Gregorian calendar; 2 Sept 1752 followed by 14 Sept; 11 days dropped",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4869,8 +4946,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4897,8 +4975,8 @@
           "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "27 August 1883 eruption, deadly tsunamis, heard 3,110 km away, red sunsets worldwide",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4911,8 +4989,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4937,8 +5016,8 @@
           "url": "https://en.wikipedia.org/wiki/The_Scream",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Munch's blood-red sky account, Krakatoa and nacreous-cloud explanations",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -4952,8 +5031,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -4979,16 +5059,16 @@
           "url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Largest recorded eruption, global cooling, 1816 Year Without a Summer, crop failures, Frankenstein",
+          "checked_on": "2026-12-12"
         },
         {
           "title": "Year Without a Summer (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1815 Tambora eruption, global cooling, 1816 crop failures and food shortages",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5001,8 +5081,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5027,8 +5108,8 @@
           "url": "https://en.wikipedia.org/wiki/Frankenstein",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1816 Year Without a Summer, Villa Diodati ghost-story challenge, early science fiction",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5043,8 +5124,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5069,8 +5151,8 @@
           "url": "https://en.wikipedia.org/wiki/Dandy_horse",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Drais's 1817 Laufmaschine in Mannheim, first bicycle; horse shortage after 1816 crop failure",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5082,8 +5164,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5108,8 +5191,8 @@
           "url": "https://en.wikipedia.org/wiki/Pompeii",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "AD 79 burial under ash and pumice; Fiorelli's plaster casts of victims",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5124,8 +5207,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5150,8 +5234,8 @@
           "url": "https://en.wikipedia.org/wiki/Pliny_the_Younger",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Two letters to Tacitus on Vesuvius, uncle's death, origin of 'Plinian eruption'",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5164,8 +5248,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5192,8 +5277,8 @@
           "url": "https://en.wikipedia.org/wiki/Run_(island)",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Banda island, Anglo-Dutch spice rivalry, Treaty of Breda ceding Run",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5208,8 +5293,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5235,8 +5321,8 @@
           "url": "https://en.wikipedia.org/wiki/Borobudur",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "9th-century Central Java Buddhist temple, 2,672 relief panels, clockwise ascending pilgrimage",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5250,8 +5336,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5277,8 +5364,8 @@
           "url": "https://en.wikipedia.org/wiki/Wayang",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Dalang-led shadow puppetry on kelir with gamelan, midnight-to-dawn, UNESCO 2003",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5292,8 +5379,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5319,8 +5407,8 @@
           "url": "https://en.wikipedia.org/wiki/Batik",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Wax-resist with canting, repeated per colour, UNESCO recognition 2 October 2009",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5336,8 +5424,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5361,8 +5450,8 @@
           "url": "https://en.wikipedia.org/wiki/Camera_obscura",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Inverted pinhole image, ancient records, eclipse observation, development into photographic camera",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5376,8 +5465,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5402,8 +5492,8 @@
           "url": "https://en.wikipedia.org/wiki/Hockney%E2%80%93Falco_thesis",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Hockney and Falco's optical-aids theory from c. 1420-1430, contested",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5415,8 +5505,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5441,8 +5532,8 @@
           "url": "https://en.wikipedia.org/wiki/Tyrian_purple",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Murex snail dye from Phoenician Tyre, tens of thousands of snails, Roman imperial use",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5455,8 +5546,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5481,8 +5573,8 @@
           "url": "https://en.wikipedia.org/wiki/Indigo_dye",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Indigo from Indigofera leaves via fermentation; yellow leucoindigo oxidizes blue; denim",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5496,8 +5588,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5522,8 +5615,8 @@
           "url": "https://en.wikipedia.org/wiki/Mummy_brown",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Pigment from Egyptian mummy flesh; Burne-Jones burying his tube in 1881",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5535,8 +5628,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5557,12 +5651,12 @@
       ],
       "sources": [
         {
-          "title": "Scheele's Green (Wikipedia)",
-          "url": "https://en.wikipedia.org/wiki/Scheele%27s_Green",
+          "title": "Scheele's green (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Scheele%27s_green",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Arsenic copper pigment used in 19th-century wallpaper, clothing, toys; arsine from damp wallpaper",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5575,8 +5669,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5601,8 +5696,8 @@
           "url": "https://en.wikipedia.org/wiki/Vantablack",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Carbon nanotube coating, ~99.965% absorption, Kapoor exclusive rights controversy",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5618,8 +5713,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5643,8 +5739,8 @@
           "url": "https://en.wikipedia.org/wiki/Prussian_blue",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Diesbach's accidental c.1706 Berlin synthesis; replaced ultramarine; thallium/caesium antidote",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5659,8 +5755,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5685,8 +5782,8 @@
           "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Hokusai's late-1831 woodblock print, widely reproduced, using imported Prussian blue",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5700,8 +5797,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5726,8 +5824,8 @@
           "url": "https://en.wikipedia.org/wiki/Cochineal",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Opuntia-dwelling insect, carminic acid, colonial export second to silver, carmine food colour",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5740,8 +5838,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5766,8 +5865,8 @@
           "url": "https://en.wikipedia.org/wiki/Mauveine",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Perkin's accidental 1856 discovery at 18 while attempting quinine; launched dye industry",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5782,8 +5881,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5808,16 +5908,16 @@
           "url": "https://en.wikipedia.org/wiki/Quinine",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Cinchona bark origin, Dutch plantations, Java 97% of world supply in 1930s",
+          "checked_on": "2026-12-12"
         },
         {
           "title": "Cinchona (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/Cinchona",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Andean cinchona bark yields quinine; Dutch cultivation in Java from 1854",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5830,8 +5930,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5855,8 +5956,8 @@
           "url": "https://en.wikipedia.org/wiki/Muqarnas",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Tiered niches transitioning wall to dome; Sala de Dos Hermanas dome, 5000+ cells",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5868,8 +5969,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5894,8 +5996,8 @@
           "url": "https://en.wikipedia.org/wiki/Catenary",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Hanging-chain curve and its inversion as a compression arch (Hooke)",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5908,8 +6010,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5933,8 +6036,8 @@
           "url": "https://en.wikipedia.org/wiki/Geodesic_dome",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Triangular lattice, strong for its weight, Fuller popularisation, Expo 67 American Pavilion",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5947,8 +6050,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -5973,8 +6077,8 @@
           "url": "https://en.wikipedia.org/wiki/Buckminsterfullerene",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "C60 truncated icosahedron structure, Fuller naming, 1996 Nobel",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -5987,8 +6091,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6013,8 +6118,8 @@
           "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1847 chlorinated lime handwashing in Vienna, rejection, acceptance after death",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6027,8 +6132,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6053,8 +6159,8 @@
           "url": "https://en.wikipedia.org/wiki/Miasma_theory",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Bad-air theory of cholera; motivated sanitation that reduced disease; malaria means bad air",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6068,8 +6174,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6094,8 +6201,8 @@
           "url": "https://en.wikipedia.org/wiki/Variolation",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Pre-Jenner smallpox inoculation in China and Ottoman Empire; Montagu bringing it to England",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6109,8 +6216,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6134,8 +6242,8 @@
           "url": "https://en.wikipedia.org/wiki/Placebo",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Placebo effects on pain, expectation and ritual, open-label placebo research still early",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6148,8 +6256,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6174,8 +6283,8 @@
           "url": "https://en.wikipedia.org/wiki/Penicillin",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Fleming's 1928 chance observation and Oxford team's 1940-41 work",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6191,8 +6300,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6216,8 +6326,8 @@
           "url": "https://en.wikipedia.org/wiki/Serendipity",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Walpole coined it 1754 from Three Princes of Serendip; penicillin example",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6235,8 +6345,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6261,8 +6372,8 @@
           "url": "https://en.wikipedia.org/wiki/Microwave_oven",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Percy Spencer at Raytheon, melted candy bar near radar, 1947 Radarange",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6275,8 +6386,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6301,8 +6413,8 @@
           "url": "https://en.wikipedia.org/wiki/Tulip_mania",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "1634-1637 bulb price spike and collapse, virus-striped tulips, contested severity",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6316,8 +6428,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6342,8 +6455,8 @@
           "url": "https://en.wikipedia.org/wiki/Zettelkasten",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Luhmann's ~90,000 numbered, linked index cards; ~50 books and 550 articles",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6359,8 +6472,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6384,8 +6498,8 @@
           "url": "https://en.wikipedia.org/wiki/Dewey_Decimal_Classification",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Dewey's 1876 ten-class system, wide use, Christianity bias criticism",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6398,8 +6512,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6424,8 +6539,8 @@
           "url": "https://en.wikipedia.org/wiki/Memex",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Bush's 1945 'As We May Think', microfilm desk, associative trails, inspired Engelbart and Nelson",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6438,8 +6553,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6464,8 +6580,8 @@
           "url": "https://en.wikipedia.org/wiki/Project_Xanadu",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Ted Nelson's 1960 hypertext project, links from all endpoints, longest-running vaporware",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6478,8 +6594,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6503,8 +6620,8 @@
           "url": "https://en.wikipedia.org/wiki/Commonplace_book",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Topical notebooks of quotes and recipes; Locke's 1685/1706 indexing method",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6517,8 +6634,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6543,8 +6661,8 @@
           "url": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Grenfell and Hunt's rubbish-dump finds from 1896-7: letters, bills, lost literature, Sappho",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6557,8 +6675,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6582,8 +6701,8 @@
           "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Qumran cave finds by Bedouin and archaeologists; texts a millennium older",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6597,8 +6716,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6623,8 +6743,8 @@
           "url": "https://en.wikipedia.org/wiki/Kryptos",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Sanborn sculpture at CIA Langley, four messages, three solved 1990s",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6636,8 +6756,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     },
     {
@@ -6662,8 +6783,8 @@
           "url": "https://en.wikipedia.org/wiki/Beale_ciphers",
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
-          "supports": "",
-          "checked_on": null
+          "supports": "Three ciphertexts in 1885 pamphlet; second solved via Declaration of Independence; hoax view",
+          "checked_on": "2026-12-12"
         }
       ],
       "related_items": [
@@ -6676,8 +6797,9 @@
       "provenance": {
         "summary_written_by": "ai",
         "review_status": "needs_human_review",
-        "sources_checked": false,
-        "added_in": "0.2"
+        "sources_checked": true,
+        "added_in": "0.2",
+        "sources_checked_by": "claude"
       }
     }
   ],
@@ -7334,7 +7456,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Boids"
     },
@@ -7420,7 +7543,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life"
     },
@@ -7458,7 +7582,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Ant_colony_optimization_algorithms"
     },
@@ -7628,7 +7753,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Lotus_effect"
     },
@@ -7678,7 +7804,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Velcro"
     },
@@ -7932,7 +8059,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart"
     },
@@ -8138,7 +8266,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Leap_second"
     },
@@ -8188,7 +8317,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
     },
@@ -8274,7 +8404,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Phyllotaxis"
     },
@@ -8558,7 +8689,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/M%C3%B6bius_strip"
     },
@@ -8788,7 +8920,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Analytical_engine"
     },
@@ -9066,7 +9199,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Linear_A"
     },
@@ -9380,7 +9514,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Linguistic_relativity"
     },
@@ -9406,7 +9541,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Guugu_Yimithirr_language"
     },
@@ -9864,7 +10000,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Tritone_paradox"
     },
@@ -9950,7 +10087,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
     },
@@ -9964,7 +10102,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Wayang"
     },
@@ -10002,7 +10141,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3"
     },
@@ -10124,7 +10264,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
     },
@@ -10186,7 +10327,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
     },
@@ -10356,7 +10498,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
     },
@@ -10636,7 +10779,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Homo_floresiensis"
     },
@@ -11070,7 +11214,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Maya_blue"
     },
@@ -11252,7 +11397,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
     },
@@ -11386,7 +11532,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Mauveine"
     },
@@ -11472,7 +11619,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Hockney%E2%80%93Falco_thesis"
     },
@@ -11582,7 +11730,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Muqarnas"
     },
@@ -11680,7 +11829,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Buckminsterfullerene"
     },
@@ -11802,7 +11952,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
     },
@@ -11912,7 +12063,8 @@
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude"
       },
       "source_url": "https://en.wikipedia.org/wiki/Serendipity"
     },

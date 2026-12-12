@@ -46,7 +46,8 @@ npm run preview  # http://localhost:4173, cek hasil build
 
 | Path | Isi |
 |---|---|
-| `public/data/discoveries.json` | Dataset v0.2: 162 item, 508 koneksi (40 item v0.1 sumbernya sudah dibuka; 122 item v0.2 belum) |
+| `public/data/discoveries.json` | Dataset v0.2: 162 item, 508 koneksi. Semua URL sumber sudah dibuka (v0.1 oleh kurator, v0.2 oleh Claude pada 2026-12-12, `sources_checked_by: "claude"`) |
+| `docs/cek-sumber-2026-12-12.md` | Laporan cek sumber v0.2: URL yang diperbaiki, ringkasan dengan klaim yang tidak didukung artikel, koneksi yang sumbernya tidak cocok |
 | `src/data.js` | Muat JSON, bangun graf, `discover()` memilih 1 Unexpected + 5 dekat lewat BFS. Pencarian lokal: `search()` (toleran aksen, imbuhan, awalan, salah ketik, sinonim ID/EN, field `aliases`), `suggest()` untuk saran saat mengetik, `nearest()` yang selalu mengembalikan topik |
 | `src/wiki.js` | Fallback Wikipedia (id lalu en), cache localStorage 7 hari (`unseen-library:wiki-cache:v1`), pesan galat offline/sibuk/jaringan |
 | `src/components/WikiPage.jsx` | Rute `#/wiki/<lang>/<judul>`: kutipan pembuka artikel, sumber, artikel mirip (morelike), topik kurasi terdekat |
@@ -78,7 +79,8 @@ Sebelum melapor selesai, jalankan workflow `/cek-sebelum-lapor`:
 ## Masalah data yang sudah diketahui
 
 - Setiap item punya minimal 4 koneksi langsung (rata-rata 6,3). Beberapa item belum punya koneksi Unexpected langsung, jadi Unexpected diambil dari 2 langkah.
-- 122 item v0.2: URL Wikipedia ditulis tanpa dibuka (`checked_on: null`, `provenance.sources_checked: false`). UI menampilkan "Tautan belum dibuka kurator". Koneksi bersumber v0.2 punya `provenance.source_checked: false`.
+- 122 item v0.2: URL Wikipedia sudah dibuka Claude pada 2026-12-12 (3 diperbaiki). Kurator manusia belum membukanya. 61 ringkasan punya klaim yang tidak didukung artikel, 18 di antaranya bertentangan atau usang: lihat `docs/cek-sumber-2026-12-12.md`.
+- 5 koneksi bersumber v0.2 masih `provenance.source_checked: false` karena artikelnya tidak mendukung alasan koneksi. UI menampilkan "Tautan sumbernya belum dibuka kurator" untuk koneksi itu.
 - Field `sources[].supports` masih berbahasa Inggris, jadi sengaja tidak ditampilkan.
 - Kategori masih teks bebas (sekitar 45 label untuk 162 item). Usulan daftar tetap ~8 kategori belum disetujui.
 - Semua ringkasan dan alasan koneksi ditulis AI dan berstatus `needs_human_review`. UI wajib menampilkan status ini.
