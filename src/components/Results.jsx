@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { discover, search } from '../data.js'
-import { exploreHref, navigate } from '../router.js'
+import { exploreHref, navigate, wikiHref } from '../router.js'
+import { WIKI_ENABLED, searchWiki } from '../wiki.js'
 import { activeTrail, goToNode, mainLine, otherPaths, startTrail, useTrails, visit } from '../trail.js'
 import { BASIS_HINT, BASIS_LABEL, num } from './format.js'
 import TrailStrip from './TrailStrip.jsx'
@@ -93,6 +94,8 @@ export default function Results({ lib, itemId, params }) {
               )}
             </p>
           )}
+
+          {q && isRoot && <WikiAlso q={q} />}
 
           {branches.length > 0 && (
             <div className="branches">
@@ -214,3 +217,31 @@ function NotFound() {
   )
 }
 
+
+// Di bawah topik kurasi: hasil Wikipedia untuk kata yang sama, supaya selalu ada jalan keluar dari rak.
+function WikiAlso({ q }) {
+  const [hits, setHits] = useState(null)
+  useEffect(() => {
+    if (!WIKI_ENABLED) return
+    const ctrl = new AbortController()
+    searchWiki(q, { signal: ctrl.signal })
+      .then(setHits)
+      .catch(() => setHits(null))
+    return () => ctrl.abort()
+  }, [q])
+  if (!hits?.length) return null
+  return (
+    <div className="wiki-hits wiki-hits--results">
+      <p className="mono wiki-hits__label">Juga di Wikipedia · bukan kurasi</p>
+      <ul className="empty__list">
+        {hits.slice(0, 4).map((h) => (
+          <li key={h.lang + h.title}>
+            <a className="link-arrow" href={wikiHref(h.lang, h.title, q)}>
+              {h.title} <span className="mono wiki-hits__lang">{h.lang.toUpperCase()}</span> <span aria-hidden="true">→</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}

@@ -8,7 +8,7 @@
  */
 
 const LANGS = ['id', 'en']
-const CACHE_KEY = 'unseen-library:wiki-cache:v1'
+const CACHE_KEY = 'unseen-library:wiki-cache:v2'
 const TTL = 7 * 24 * 3600 * 1000
 const MAX_ENTRIES = 150
 const TIMEOUT = 8000
@@ -94,7 +94,14 @@ export function searchWiki(query, { signal } = {}) {
   })
 }
 
-/** Satu artikel: ringkasan pembuka + 6 artikel mirip (morelike) sebagai koneksi. */
+// Ambil n judul yang tersebar merata dari daftar alfabetis, supaya cabang tidak semuanya berawalan "A".
+function spread(list, n) {
+  if (list.length <= n) return list
+  const step = list.length / n
+  return Array.from({ length: n }, (_, i) => list[Math.floor(i * step + step / 2)])
+}
+
+/** Satu artikel: ringkasan pembuka, artikel mirip (morelike), dan tautan di dalam artikel sebagai cabang. */
 export function getWikiPage(lang, title, { signal } = {}) {
   if (!LANGS.includes(lang)) return Promise.reject(new WikiError('missing'))
   return cached(`p:${lang}:${title}`, async () => {
@@ -113,10 +120,16 @@ export function getWikiPage(lang, title, { signal } = {}) {
     )
     const page = data.query?.pages?.[0]
     if (!page || page.missing) throw new WikiError('missing')
-    const related = await getJSON(
-      api(lang, { action: 'query', list: 'search', srsearch: `morelike:${page.title}`, srlimit: '6', srprop: 'snippet' }),
-      signal,
-    ).catch(() => null)
+    const [related, links] = await Promise.all([
+      getJSON(
+        api(lang, { action: 'query', list: 'search', srsearch: `morelike:${page.title}`, srlimit: '8', srprop: 'snippet' }),
+        signal,
+      ).catch(() => null),
+      getJSON(api(lang, { action: 'query', prop: 'links', plnamespace: '0', pllimit: 'max', titles: page.title }), signal).catch(
+        () => null,
+      ),
+    ])
+    const linkTitles = (links?.query?.pages?.[0]?.links ?? []).map((l) => l.title).filter((t) => !/^\d+$/.test(t) && !/^(Daftar|List of) /.test(t))
     return {
       lang,
       title: page.title,
@@ -125,6 +138,7 @@ export function getWikiPage(lang, title, { signal } = {}) {
       related: (related?.query?.search ?? [])
         .filter((h) => h.title !== page.title)
         .map((h) => ({ title: h.title, snippet: clean(h.snippet) })),
+      links: spread(linkTitles.filter((t) => t !== page.title && !(related?.query?.search ?? []).some((h) => h.title === t)), 8),
       fetchedOn: new Date().toISOString().slice(0, 10),
     }
   })

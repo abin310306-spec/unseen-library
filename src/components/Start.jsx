@@ -1,5 +1,5 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react'
-import { MAX_QUERY, nearest, search, suggest, validateQuery } from '../data.js'
+import { MAX_QUERY, nearest, searchConfidence, suggest, validateQuery } from '../data.js'
 import { exploreHref, navigate, wikiHref } from '../router.js'
 import { WIKI_ENABLED, WIKI_ERROR_TEXT, searchWiki } from '../wiki.js'
 import { activeTrail, startTrail, useTrails } from '../trail.js'
@@ -38,8 +38,9 @@ export default function Start({ lib, titleAs: Title = 'h1' }) {
       open(suggestions[active].id, query.trim())
       return
     }
-    const matches = search(lib, query)
-    if (!matches.length) {
+    const { items: matches, strong } = searchConfidence(lib, query)
+    if (!strong) {
+      // Rak kurasi tidak punya yang benar-benar cocok: tampilkan kandidat kurasi + Wikipedia, jangan lompat ke topik yang meleset.
       setListOpen(false)
       setEmpty(query.trim())
       return
@@ -222,7 +223,10 @@ function mulberry(a) {
 
 // Nol hasil persis: tampilkan topik kurasi terdekat, lalu hasil Wikipedia (bukan kurasi).
 function NoMatch({ lib, query, onOpen }) {
-  const near = useMemo(() => nearest(lib, query, 4), [lib, query])
+  const near = useMemo(() => {
+    const weak = searchConfidence(lib, query).items.slice(0, 4)
+    return weak.length ? { items: weak, fuzzy: true } : nearest(lib, query, 4)
+  }, [lib, query])
   const [wiki, setWiki] = useState({ state: WIKI_ENABLED ? 'loading' : 'off', hits: [] })
   const [retry, setRetry] = useState(0)
 
@@ -240,20 +244,7 @@ function NoMatch({ lib, query, onOpen }) {
 
   return (
     <div className="empty" role="status">
-      <p>
-        Rak kurasi belum punya topik tentang “{query}”.{' '}
-        {near.fuzzy ? 'Yang paling mirip:' : 'Mulai dari salah satu topik yang paling banyak terhubung:'}
-      </p>
-      <ul className="empty__list">
-        {near.items.map((it) => (
-          <li key={it.id}>
-            <button className="link-arrow" onClick={() => onOpen(it.id, query)}>
-              {it.title} <span aria-hidden="true">→</span>
-            </button>
-          </li>
-        ))}
-      </ul>
-
+      <p>Rak kurasi belum punya topik persis tentang “{query}”.</p>
       {wiki.state !== 'off' && (
         <div className="wiki-hits">
           <p className="mono wiki-hits__label">Dari Wikipedia · bukan kurasi</p>
@@ -271,7 +262,7 @@ function NoMatch({ lib, query, onOpen }) {
           )}
           {wiki.hits.length > 0 && (
             <ul className="empty__list">
-              {wiki.hits.slice(0, 5).map((h) => (
+              {wiki.hits.slice(0, 6).map((h) => (
                 <li key={h.lang + h.title}>
                   <a className="link-arrow" href={wikiHref(h.lang, h.title, query)}>
                     {h.title} <span className="mono wiki-hits__lang">{h.lang.toUpperCase()}</span> <span aria-hidden="true">→</span>
@@ -282,6 +273,17 @@ function NoMatch({ lib, query, onOpen }) {
           )}
         </div>
       )}
+      <p className="mono wiki-hits__label empty__rack">{near.fuzzy ? 'Dari rak kurasi, yang paling dekat' : 'Atau mulai dari rak kurasi'}</p>
+      <ul className="empty__list">
+        {near.items.map((it) => (
+          <li key={it.id}>
+            <button className="link-arrow" onClick={() => onOpen(it.id, query)}>
+              {it.title} <span aria-hidden="true">→</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+
     </div>
   )
 }

@@ -252,6 +252,23 @@ export function search(lib, query, { limit = Infinity } = {}) {
     .map((r) => lib.items.get(r.id))
 }
 
+/**
+ * Seberapa yakin hasil teratas memang tentang yang diketik.
+ * Kuat = kata yang diketik cocok persis/akar kata dengan judul, alias, atau tag.
+ */
+export function searchConfidence(lib, query) {
+  const q = tokens(query)
+  if (!q.length) return { items: [], strong: false }
+  const rawNorm = normalize(query).trim()
+  const scored = lib.index
+    .map((e) => ({ id: e.id, score: scoreEntry(e, q, rawNorm) }))
+    .filter((r) => r.score >= 0.8)
+    .sort((a, b) => b.score - a.score)
+  const top = scored[0]?.score ?? 0
+  // judul 5, alias 4, tag 3,5 per kata; dikali cakupan kata
+  return { items: scored.slice(0, 6).map((r) => lib.items.get(r.id)), strong: top >= 3.4 * Math.min(q.length, 2) * 0.75 }
+}
+
 /** Saran saat mengetik: sama dengan search, ditambah pencocokan awalan untuk kata yang belum selesai. */
 export function suggest(lib, query, limit = 6) {
   if (normalize(query).trim().length < 2) return []

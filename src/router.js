@@ -29,4 +29,5 @@ export function navigate(hash) {
 
 export const exploreHref = (id, params) => href(`/jelajah/${encodeURIComponent(id)}`, params)
 
-export const wikiHref = (lang, title, q) => href(`/wiki/${lang}/${encodeURIComponent(title)}`, q ? { q } : null)
+export const wikiHref = (lang, title, q, trail) =>
+  href(`/wiki/${lang}/${encodeURIComponent(title)}`, { q: q || null, jejak: trail?.length ? trail.slice(-8).join('|') : null })

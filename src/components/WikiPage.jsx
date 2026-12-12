@@ -8,6 +8,9 @@ import { num, shortDate } from './format.js'
 // Halaman hasil Wikipedia: bukan kurasi. Tidak masuk trail (trail hanya untuk topik kurasi).
 export default function WikiPage({ lib, lang, title, params }) {
   const q = params.get('q')
+  // Jejak Wikipedia dibawa di URL (bukan di Trail kurasi): judul-judul sebelum halaman ini.
+  const before = useMemo(() => (params.get('jejak') ?? '').split('|').filter(Boolean), [params])
+  const nextTrail = [...before, title]
   const [state, setState] = useState({ status: 'loading' })
   const [retry, setRetry] = useState(0)
 
@@ -36,6 +39,17 @@ export default function WikiPage({ lib, lang, title, params }) {
     <div className="wiki">
       <div className="wiki__body">
         <p className="mono wiki__badge">Dari Wikipedia · bukan kurasi</p>
+        {before.length > 0 && (
+          <nav className="wiki__crumbs mono" aria-label="Jejak Wikipedia">
+            {before.map((t, i) => (
+              <span key={t + i}>
+                <a href={wikiHref(lang, t, q, before.slice(0, i))}>{t}</a>
+                <span aria-hidden="true"> → </span>
+              </span>
+            ))}
+            <span aria-current="page">{state.page?.title ?? title}</span>
+          </nav>
+        )}
         <h1 className="display topic__title" tabIndex={-1}>
           {state.page?.title ?? title}
         </h1>
@@ -96,26 +110,26 @@ export default function WikiPage({ lib, lang, title, params }) {
         )}
 
         {state.status === 'done' && (
-          <section aria-labelledby="wiki-rel" className="wiki__group">
-            <h2 id="wiki-rel" className="mono index__label">
-              Artikel mirip di Wikipedia
-            </h2>
-            <p className="wiki__hint mono">Dipilih otomatis oleh pencarian Wikipedia, tanpa alasan koneksi.</p>
-            {state.page.related.length ? (
-              <ol className="wiki__list">
-                {state.page.related.map((r) => (
-                  <li key={r.title}>
-                    <a className="wiki__row" href={wikiHref(lang, r.title, q)}>
-                      <span className="wiki__title">{r.title}</span>
-                      {r.snippet && <span className="wiki__snippet">{r.snippet}</span>}
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            ) : (
-              <p className="index__empty">Wikipedia tidak memberi artikel mirip untuk judul ini.</p>
-            )}
-          </section>
+          <WikiBranches
+            id="wiki-rel"
+            label="Artikel mirip di Wikipedia"
+            hint="Dipilih otomatis oleh pencarian Wikipedia, tanpa alasan koneksi."
+            rows={state.page.related}
+            lang={lang}
+            q={q}
+            trail={nextTrail}
+          />
+        )}
+        {state.status === 'done' && state.page.links?.length > 0 && (
+          <WikiBranches
+            id="wiki-links"
+            label="Disebut di artikel ini"
+            hint="Tautan dari dalam artikel. Ikuti untuk membuka cabang baru."
+            rows={state.page.links.map((t) => ({ title: t }))}
+            lang={lang}
+            q={q}
+            trail={nextTrail}
+          />
         )}
 
         <p>
@@ -125,5 +139,31 @@ export default function WikiPage({ lib, lang, title, params }) {
         </p>
       </div>
     </div>
+  )
+}
+
+function WikiBranches({ id, label, hint, rows, lang, q, trail }) {
+  return (
+    <section aria-labelledby={id} className="wiki__group">
+      <h2 id={id} className="mono index__label">
+        {label}
+      </h2>
+      <p className="wiki__hint mono">{hint}</p>
+      {rows.length ? (
+        <ol className="wiki__list">
+          {rows.map((r, i) => (
+            <li key={r.title}>
+              <a className="wiki__row wiki__row--num" href={wikiHref(lang, r.title, q, trail)}>
+                <span className="mono wiki__no">{String(i + 1).padStart(2, '0')}</span>
+                <span className="wiki__title">{r.title}</span>
+                {r.snippet && <span className="wiki__snippet">{r.snippet}</span>}
+              </a>
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <p className="index__empty">Wikipedia tidak memberi cabang untuk judul ini.</p>
+      )}
+    </section>
   )
 }

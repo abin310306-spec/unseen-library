@@ -1473,3 +1473,48 @@ a.wiki__row {
 .landing .hrh-nav {
   background: color-mix(in srgb, var(--ink) 88%, transparent);
 }
+
+a.wiki__row.wiki__row--num {
+  grid-template-columns: 2.25rem 1fr;
+}
+.wiki__row--num .wiki__snippet {
+  grid-column: 2;
+}
+.wiki__crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.35rem;
+  margin: 0 0 1rem;
+  color: var(--stone);
+  font-size: 0.72rem;
+}
+.wiki__crumbs a {
+  color: var(--stone);
+}
+.wiki__crumbs [aria-current] {
+  color: var(--ivory);
+}
+
+.wiki-hits--results {
+  max-width: 56ch;
+}
+
+.wiki__slip,
+.wiki__slip .slip__title a {
+  color: var(--ink);
+}
+.wiki__slip .slip__meta,
+.wiki__slip .slip__checked {
+  color: var(--stone-on-ivory);
+}
+
+.empty__rack {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--rule);
+}
+.empty .wiki-hits {
+  margin-top: 0.5rem;
+  padding-top: 0;
+  border-top: 0;
+}
