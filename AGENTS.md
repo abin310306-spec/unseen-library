@@ -48,7 +48,7 @@ npm run preview  # http://localhost:4173, cek hasil build
 |---|---|
 | `public/data/discoveries.json` | Dataset v0.3: 509 item, 1658 koneksi. Semua URL Wikipedia sudah dicek ada (40 item v0.1 dibuka manual, sisanya dicek otomatis lewat API Wikipedia 2026-12-12) |
 | `src/data.js` | Muat JSON, bangun graf, `discover()` memilih 1 Unexpected + 5 dekat lewat BFS. Pencarian lokal: `search()` (toleran aksen, imbuhan, awalan, salah ketik, sinonim ID/EN, field `aliases`), `suggest()` untuk saran saat mengetik, `nearest()` yang selalu mengembalikan topik |
-| `src/wiki.js` | Fallback Wikipedia (id lalu en), cache localStorage 7 hari (`unseen-library:wiki-cache:v1`), pesan galat offline/sibuk/jaringan |
+| `src/wiki.js` | Fallback Wikipedia (id lalu en), cache localStorage 7 hari (`unseen-library:wiki-cache:v2`), pesan galat offline/sibuk/jaringan |
 | `src/components/WikiPage.jsx` | Rute `#/wiki/<lang>/<judul>`: kutipan pembuka artikel, sumber, artikel mirip (morelike), topik kurasi terdekat |
 | `src/trail.js` | Store trail (localStorage, `useSyncExternalStore`), model jalur tengah |
 | `src/router.js` | Hash routing: `#/` (landing), `#/cari` (Start), `#/jelajah/<id>?q=&buka=<id>`, `#/trail`, `#/trail/bagikan/<ids>` |
@@ -77,7 +77,7 @@ Sebelum melapor selesai, jalankan workflow `/cek-sebelum-lapor`:
 
 ## Masalah data yang sudah diketahui
 
-- Setiap item punya minimal 4 koneksi langsung (rata-rata 6,3). Beberapa item belum punya koneksi Unexpected langsung, jadi Unexpected diambil dari 2 langkah.
+- Setiap item punya minimal 4 koneksi langsung (rata-rata sekitar 6,5) dan minimal 1 koneksi Unexpected langsung.
 - Item v0.2 dan v0.3: URL Wikipedia dicek otomatis (judul ada, redirect diikuti, `provenance.link_check`). Isi ringkasan belum dicocokkan kurator dengan artikelnya.
 - Koneksi v0.3 berlabel Bersumber berasal dari bukti tautan: artikel Wikipedia salah satu topik menautkan ke artikel pasangannya (`provenance.evidence: "wikipedia-link"`, `evidence_note` tampil di Detail). Alasan yang berupa analogi tetap Tafsiran walau ada tautan. Koneksi bersumber v0.2 punya `provenance.source_checked: false`.
 - Field `sources[].supports` masih berbahasa Inggris, jadi sengaja tidak ditampilkan.
