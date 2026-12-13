@@ -46,10 +46,11 @@ npm run preview  # http://localhost:4173, cek hasil build
 
 | Path | Isi |
 |---|---|
-| `public/data/discoveries.json` | Dataset v0.2: 162 item, 508 koneksi. Semua URL sumber sudah dibuka (v0.1 oleh kurator, v0.2 oleh Claude pada 2026-12-12, `sources_checked_by: "claude"`) |
+| `public/data/discoveries.json` | Dataset v0.3: 509 item, 1658 koneksi. v0.1 dibuka kurator; v0.2 dibuka Claude 2026-12-12 (`sources_checked_by: "claude"`); v0.3 (347 item) judul Wikipedia dicek otomatis lewat API |
+| `scripts/data-v3/` | Skrip pembuat data v0.3 (item, koneksi, cek judul, peta tautan antarartikel, merge) |
 | `docs/cek-sumber-2026-12-12.md` | Laporan cek sumber v0.2: URL yang diperbaiki, ringkasan dengan klaim yang tidak didukung artikel, koneksi yang sumbernya tidak cocok |
 | `src/data.js` | Muat JSON, bangun graf, `discover()` memilih 1 Unexpected + 5 dekat lewat BFS. Pencarian lokal: `search()` (toleran aksen, imbuhan, awalan, salah ketik, sinonim ID/EN, field `aliases`), `suggest()` untuk saran saat mengetik, `nearest()` yang selalu mengembalikan topik |
-| `src/wiki.js` | Fallback Wikipedia (id lalu en), cache localStorage 7 hari (`unseen-library:wiki-cache:v1`), pesan galat offline/sibuk/jaringan |
+| `src/wiki.js` | Fallback Wikipedia (id lalu en), cache localStorage 7 hari (`unseen-library:wiki-cache:v2`), pesan galat offline/sibuk/jaringan |
 | `src/components/WikiPage.jsx` | Rute `#/wiki/<lang>/<judul>`: kutipan pembuka artikel, sumber, artikel mirip (morelike), topik kurasi terdekat |
 | `src/trail.js` | Store trail (localStorage, `useSyncExternalStore`), model jalur tengah |
 | `src/router.js` | Hash routing: `#/` (landing), `#/cari` (Start), `#/jelajah/<id>?q=&buka=<id>`, `#/trail`, `#/trail/bagikan/<ids>` |
@@ -78,9 +79,11 @@ Sebelum melapor selesai, jalankan workflow `/cek-sebelum-lapor`:
 
 ## Masalah data yang sudah diketahui
 
-- Setiap item punya minimal 4 koneksi langsung (rata-rata 6,3). Beberapa item belum punya koneksi Unexpected langsung, jadi Unexpected diambil dari 2 langkah.
+- Setiap item punya minimal 4 koneksi langsung (rata-rata sekitar 6,5) dan minimal 1 koneksi Unexpected langsung.
 - 122 item v0.2: URL Wikipedia sudah dibuka Claude pada 2026-12-12 (3 diperbaiki). Kurator manusia belum membukanya. 61 ringkasan punya klaim yang tidak didukung artikel, 18 di antaranya bertentangan atau usang: lihat `docs/cek-sumber-2026-12-12.md`.
+- 347 item v0.3: judul Wikipedia dicek ada lewat API (`provenance.link_check`), isi ringkasan belum dicocokkan dengan artikel oleh siapa pun.
+- Koneksi v0.3 berlabel Bersumber berasal dari bukti tautan: artikel Wikipedia salah satu topik menautkan ke artikel pasangannya (`provenance.evidence: "wikipedia-link"`, `evidence_note` tampil di Detail). Alasan yang berupa analogi tetap Tafsiran walau ada tautan.
 - 5 koneksi bersumber v0.2 masih `provenance.source_checked: false` karena artikelnya tidak mendukung alasan koneksi. UI menampilkan "Tautan sumbernya belum dibuka kurator" untuk koneksi itu.
 - Field `sources[].supports` masih berbahasa Inggris, jadi sengaja tidak ditampilkan.
-- Kategori masih teks bebas (sekitar 45 label untuk 162 item). Usulan daftar tetap ~8 kategori belum disetujui.
+- Kategori masih teks bebas (sekitar 54 label untuk 509 item). Usulan daftar tetap ~8 kategori belum disetujui.
 - Semua ringkasan dan alasan koneksi ditulis AI dan berstatus `needs_human_review`. UI wajib menampilkan status ini.
