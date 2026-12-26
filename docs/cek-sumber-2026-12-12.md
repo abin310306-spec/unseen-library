@@ -12,6 +12,13 @@ Claude membuka semua tautan Wikipedia yang sebelumnya `checked_on: null` (126 su
 
 Catatan per klaim di bawah ditulis oleh pemeriksa (AI) dalam bahasa Inggris, dari salinan artikel Wikipedia yang dibaca lewat WebFetch.
 
+## Tindak lanjut 25 Des 2026
+
+- 18 ringkasan di Prioritas 1 ditulis ulang oleh AI setelah artikel Wikipedia-nya dibaca lagi. Item yang diubah punya `summary_revised_on`.
+- 5 koneksi bersumber yang belum didukung sekarang punya alasan baru, dan dua di antaranya memakai `source_url` lain. 6 koneksi lain yang ikut memuat klaim lama juga ditulis ulang. Semuanya punya `reason_revised_on`.
+- Tiga catatan di bawah ternyata keliru: definisi sesium memang diadopsi pada 1967 (artikel Second), gas arsen dari jamur didukung artikel Scheele's green, dan peran album paus 1970 didukung artikel albumnya.
+- Prioritas 2 belum dikerjakan. Semua `review_status` tetap `needs_human_review` sampai dibaca manusia.
+
 ## Prioritas 1: bertentangan atau usang
 
 Klaim di ringkasan ini bertentangan dengan artikel atau sudah ketinggalan. Sebaiknya ringkasannya diperbaiki sebelum dipamerkan.
