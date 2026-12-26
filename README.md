@@ -73,4 +73,4 @@ Ahmad Rafsan owns the product: the idea, the scope and the final calls on visual
 
 ## Credits
 
-Components, fonts and images are listed in [CREDITS.md](CREDITS.md). This repository has no licence for its own code yet, so all rights are reserved for now.
+Components, fonts and images are listed in [CREDITS.md](CREDITS.md). The code is under the [MIT License](LICENSE). That licence does not cover the third-party parts listed in the credits, the Wikipedia extracts in `scripts/data-v3/` (CC BY-SA 4.0), or the summaries and connections in `public/data/`.
