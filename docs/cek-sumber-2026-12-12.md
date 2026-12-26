@@ -187,7 +187,7 @@ Klaimnya mungkin benar, tapi artikel Wikipedia yang dipakai tidak menyebutnya. P
 
 ## Koneksi yang sumbernya tidak mendukung alasan
 
-Tetap `source_checked: false`. Pilihannya: ganti `source_url`, atau ubah `basis` jadi `interpretive` (label Tafsiran).
+Selesai 25 Des 2026: kelimanya sudah diberi alasan baru dan sekarang `source_checked: true`. Catatan asli 12 Des: tetap `source_checked: false`. Pilihannya: ganti `source_url`, atau ubah `basis` jadi `interpretive` (label Tafsiran).
 
 - **c146** godel-incompleteness → turing-machine (Turing_machine): Gödel mentioned (answered Hilbert's completeness/consistency questions in 1930) but article does not tie Turing's machine to Gödel's incompleteness results
 - **c451** memex → project-xanadu (Project_Xanadu): Article mentions Bush's memex only as namesake of a company, not as Nelson's cited inspiration

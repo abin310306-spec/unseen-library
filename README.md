@@ -11,7 +11,7 @@ A library for things you did not know you were looking for. Type one word, and i
 - **Search or browse.** The search box forgives typos, accents and Indonesian affixes. If nothing on the shelf matches well, it offers Wikipedia results, labelled as not curated.
 - **One unexpected, five near.** Every topic opens a numbered index. The unexpected idea comes first.
 - **Reasons you can check.** Each connection says why two ideas are linked and whether that link is sourced or an interpretation.
-- **Trails.** The app remembers the path you followed, including side branches, and turns it into a link you can share.
+- **Trails.** The app remembers the path you followed, including side branches. You can share the main line as a link.
 
 ![Landing page](docs/img/landing.png)
 
@@ -19,12 +19,13 @@ A library for things you did not know you were looking for. Type one word, and i
 
 The shelf holds 509 ideas and 1,658 connections (`public/data/discoveries.json`, v0.3).
 
-**AI wrote every summary and every connection reason, and none has passed human review yet.** The site footer says the same. Read them as starting points and open the source.
+**AI wrote every summary and every connection reason, and none has passed human review yet.** Read them as starting points and open the source.
 
 | | Count |
 |---|---|
 | Connections labelled as interpretation | 1,354 |
 | Connections labelled as sourced | 304 |
+| Of those, backed only by one article linking to the other, reason not compared | 251 |
 | Summaries checked against their article and corrected on 25 Dec 2026 | 18 |
 | Summaries still holding claims their article does not mention | 43 |
 | Summaries added in v0.3, article confirmed to exist but text not compared | 347 |
@@ -33,7 +34,7 @@ Nearly all sources are Wikipedia articles. The full check, claim by claim, is in
 
 ## Run it
 
-Needs Node.js 20.19 or newer.
+Needs Node.js 20.19+ or 22.12+.
 
 ```bash
 npm install
@@ -61,7 +62,7 @@ Three decisions shape the project: it stays static with no backend, account or p
 
 ## Who did what
 
-Ahmad Rafsan owns the product: the idea, the scope and the final calls on visuals. Claude, an AI coding agent, wrote most of the code, the dataset and the source checks, and the commit history shows it.
+Ahmad Rafsan owns the product: the idea, the scope and the final calls on visuals. Claude, an AI coding agent, wrote most of the code, the dataset, the source checks and this README, including work committed under Rafsan's name.
 
 ## Not done yet
 
