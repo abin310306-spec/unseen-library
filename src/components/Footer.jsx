@@ -1,8 +1,8 @@
 export default function Footer({ lib }) {
   return (
     <footer className="site-footer mono">
-      <span>Sampel v0.2{lib ? ` · ${lib.items.size} topik` : ''}</span>
-      <span>Ringkasan ditulis AI dan masih ditinjau kurator. Cek sumbernya.</span>
+      <span>Data v0.3{lib ? ` · ${lib.items.size} topik` : ''}</span>
+      <span>Ringkasan ditulis AI dan belum ditinjau manusia. Cek sumbernya.</span>
       <span>Jejakmu tersimpan di browser ini saja.</span>
       <span>
         Latar:{' '}

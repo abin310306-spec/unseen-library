@@ -1,4 +1,4 @@
-# AGENTS.md — The Unseen Library (frontend v0.1)
+# AGENTS.md — The Unseen Library (frontend v0.6)
 
 Baca file ini sebelum mengubah apa pun. Aturan rinci ada di `.agent/rules/`.
 
@@ -80,10 +80,10 @@ Sebelum melapor selesai, jalankan workflow `/cek-sebelum-lapor`:
 ## Masalah data yang sudah diketahui
 
 - Setiap item punya minimal 4 koneksi langsung (rata-rata sekitar 6,5) dan minimal 1 koneksi Unexpected langsung.
-- 122 item v0.2: URL Wikipedia sudah dibuka Claude pada 2026-12-12 (3 diperbaiki). Kurator manusia belum membukanya. 61 ringkasan punya klaim yang tidak didukung artikel, 18 di antaranya bertentangan atau usang: lihat `docs/cek-sumber-2026-12-12.md`.
+- 122 item v0.2: URL Wikipedia sudah dibuka Claude pada 2026-12-12 (3 diperbaiki). Kurator manusia belum membukanya. 18 ringkasan yang bertentangan atau usang ditulis ulang 2026-12-25 (`summary_revised_on`). 43 lainnya masih punya klaim yang tidak disebut artikel: lihat `docs/cek-sumber-2026-12-12.md`.
 - 347 item v0.3: judul Wikipedia dicek ada lewat API (`provenance.link_check`), isi ringkasan belum dicocokkan dengan artikel oleh siapa pun.
 - Koneksi v0.3 berlabel Bersumber berasal dari bukti tautan: artikel Wikipedia salah satu topik menautkan ke artikel pasangannya (`provenance.evidence: "wikipedia-link"`, `evidence_note` tampil di Detail). Alasan yang berupa analogi tetap Tafsiran walau ada tautan.
-- 5 koneksi bersumber v0.2 masih `provenance.source_checked: false` karena artikelnya tidak mendukung alasan koneksi. UI menampilkan "Tautan sumbernya belum dibuka kurator" untuk koneksi itu.
+- 5 koneksi bersumber v0.2 yang dulu tidak didukung artikelnya diberi alasan baru 2026-12-25 (`reason_revised_on`). Untuk koneksi yang `provenance.source_checked: false`, UI menampilkan "Tautan sumbernya belum dibuka kurator" untuk koneksi itu.
 - Field `sources[].supports` masih berbahasa Inggris, jadi sengaja tidak ditampilkan.
 - Kategori masih teks bebas (sekitar 54 label untuk 509 item). Usulan daftar tetap ~8 kategori belum disetujui.
 - Semua ringkasan dan alasan koneksi ditulis AI dan berstatus `needs_human_review`. UI wajib menampilkan status ini.
