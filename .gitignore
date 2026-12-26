@@ -2,3 +2,11 @@ node_modules
 dist
 *.zip
 .vercel
+
+# Kunci dan setelan lokal
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.netlify/
