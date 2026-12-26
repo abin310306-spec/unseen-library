@@ -2060,7 +2060,7 @@
     {
       "id": "tardigrade",
       "title": "Tardigrada, beruang air yang nyaris tak bisa mati",
-      "summary": "Tardigrada berukuran kurang dari satu milimeter dan hidup di lumut. Dalam keadaan kering ia masuk fase tun yang tahan terhadap dingin ekstrem, radiasi, dan ruang hampa. Pada 2007 tardigrada dibawa ke orbit dan sebagian selamat.",
+      "summary": "Kebanyakan tardigrada berukuran di bawah setengah milimeter. Dalam keadaan kering ia masuk fase tun yang tahan terhadap dingin ekstrem, radiasi, dan ruang hampa. Pada 2007 tardigrada kering dibawa ke orbit: ruang hampa saja tidak membunuhnya, tetapi banyak yang mati saat juga terkena sinar ultraviolet.",
       "category": "Biologi",
       "tags": [
         "mikroskopis",
@@ -2079,7 +2079,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Size, moss habitat, tun state resistance, 2007 FOTON-M3 space exposure survival",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -2099,7 +2099,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -2372,7 +2373,7 @@
     {
       "id": "axolotl",
       "title": "Axolotl yang menumbuhkan kembali kakinya",
-      "summary": "Axolotl adalah salamander dari danau-danau sekitar Kota Meksiko yang tetap berbentuk larva seumur hidup. Ia bisa menumbuhkan kembali kaki, ekor, bahkan sebagian jantung dan otak. Di alam liar, populasinya terancam punah.",
+      "summary": "Axolotl adalah salamander dari danau-danau sekitar Kota Meksiko yang menjadi dewasa tanpa bermetamorfosis, jadi insangnya tetap di luar dan ia terus hidup di air. Ia bisa menumbuhkan kembali kaki, bahkan sebagian jaringan jantung dan otak. Di alam liar, populasinya terancam punah.",
       "category": "Biologi",
       "tags": [
         "regenerasi",
@@ -2392,7 +2393,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Habitat near Mexico City, neoteny, regeneration, critically endangered status",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -2409,7 +2410,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -2509,7 +2511,7 @@
     {
       "id": "komodo",
       "title": "Komodo yang bisa bertelur tanpa jantan",
-      "summary": "Komodo adalah kadal terbesar yang masih hidup, endemik di Komodo, Rinca, Flores, dan pulau sekitarnya. Pada 2006 dua betina di kebun binatang Inggris bertelur dan menetas tanpa pernah kawin dengan jantan, contoh partenogenesis.",
+      "summary": "Komodo adalah kadal terbesar yang masih hidup, endemik di Komodo, Rinca, Flores, dan pulau sekitarnya. Pada 2006 dilaporkan bahwa Flora, betina di Kebun Binatang Chester, Inggris, bertelur tanpa pernah bersama jantan. Tujuh telurnya menetas, contoh partenogenesis.",
       "category": "Nusantara",
       "tags": [
         "kadal",
@@ -2529,7 +2531,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Largest living lizard, island range, parthenogenesis at London and Chester zoos",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -2548,7 +2550,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -3857,7 +3860,7 @@
     {
       "id": "javanese-script",
       "title": "Aksara Jawa dan kisah Aji Saka",
-      "summary": "Aksara Jawa adalah abugida keturunan aksara Brahmi lewat aksara Kawi. Urutan 20 huruf dasarnya, ha na ca ra ka, sering dibaca sebagai puisi pendek tentang dua abdi Aji Saka yang bertarung sampai sama-sama mati.",
+      "summary": "Aksara Jawa adalah abugida keturunan aksara Brahmi lewat aksara Kawi. Bahasa Jawa modern memakai 20 huruf dasar dari 33 huruf aslinya. Urutannya, ha na ca ra ka, sering dikaitkan dengan legenda Aji Saka.",
       "category": "Nusantara",
       "tags": [
         "aksara",
@@ -3878,7 +3881,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Abugida descended from Brahmi via Kawi; hanacaraka order and Aji Saka myth",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -3896,7 +3899,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -4073,7 +4077,7 @@
     {
       "id": "esperanto",
       "title": "Esperanto, bahasa yang dirancang untuk damai",
-      "summary": "L. L. Zamenhof menerbitkan Esperanto pada 1887 dengan harapan bahasa netral bisa mengurangi konflik antarbangsa. Tata bahasanya dibuat tanpa pengecualian, dan kini ada sejumlah kecil penutur asli yang belajar dari orang tuanya.",
+      "summary": "L. L. Zamenhof menerbitkan Esperanto pada 1887 dengan harapan bahasa kedua yang mudah dipelajari bisa mendorong perdamaian dan saling pengertian antarbangsa. Kini ada sekitar dua ribu penutur asli.",
       "category": "Bahasa",
       "tags": [
         "bahasa buatan",
@@ -4092,7 +4096,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Zamenhof's 1887 Unua Libro, peace goal, ~1,000-2,000 native speakers",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -4110,13 +4114,14 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
       "id": "henry-molaison",
       "title": "H.M., pria yang tak bisa membuat ingatan baru",
-      "summary": "Setelah operasi epilepsi pada 1953 mengangkat sebagian besar hipokampusnya, Henry Molaison tak bisa lagi menyimpan ingatan baru. Anehnya ia tetap bisa belajar keterampilan seperti menggambar lewat cermin, tanpa ingat pernah berlatih.",
+      "summary": "Pada 1953 operasi epilepsi mengangkat bagian depan hipokampus Henry Molaison di kedua sisi otak, dan sejak itu ia tak bisa lagi menyimpan ingatan baru. Ia tetap bisa belajar keterampilan seperti menggambar lewat cermin. Pemeriksaan otaknya setelah ia wafat menunjukkan sekitar separuh jaringan hipokampusnya masih ada.",
       "category": "Ilmu kognitif",
       "tags": [
         "ingatan",
@@ -4136,7 +4141,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "1953 temporal lobectomy, anterograde amnesia, mirror-drawing learning without memory",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -4158,7 +4163,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -4714,7 +4720,7 @@
     {
       "id": "whale-song",
       "title": "Nyanyian paus bungkuk",
-      "summary": "Paus bungkuk jantan menyanyikan rangkaian bunyi berulang yang bisa berlangsung berjam-jam. Lagu ini berubah dari musim ke musim dan bisa menyebar antarpopulasi. Album rekamannya pada 1970 ikut menggerakkan kampanye menyelamatkan paus.",
+      "summary": "Paus bungkuk jantan menyanyikan lagu yang biasanya berlangsung sampai sekitar setengah jam, lalu mengulangnya berjam-jam. Lagunya berubah seiring waktu dan kadang menyebar ke populasi tetangga. Album rekamannya pada 1970 ikut melahirkan gerakan menyelamatkan paus.",
       "category": "Bunyi & musik",
       "tags": [
         "paus",
@@ -4733,7 +4739,23 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Male humpback song repeated for hours, evolving yearly, 1970 album release",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
+        },
+        {
+          "title": "Humpback whale (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Humpback_whale",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "supports": "Song length, change over time, and spread between neighbouring populations",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "title": "Songs of the Humpback Whale (album) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Songs_of_the_Humpback_Whale_(album)",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "supports": "The 1970 album helped spawn the Save the Whales movement",
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -4753,7 +4775,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -5026,7 +5049,7 @@
     {
       "id": "trap-streets",
       "title": "Jalan jebakan: kebohongan sengaja di peta",
-      "summary": "Pembuat peta kadang memasukkan jalan atau kota fiktif untuk memergoki penjiplak. Kota kertas Agloe di New York sempat menjadi nyata ketika sebuah toko dibangun di lokasi itu dan memakai namanya.",
+      "summary": "Pembuat peta kadang memasukkan jalan atau kota fiktif untuk memergoki penjiplak. Salah satunya Agloe di New York, nama yang disusun dari huruf inisial dua pembuatnya. Belakangan sebuah pondok pancing di dekat titik itu berganti nama menjadi Agloe Lodge.",
       "category": "Peta & waktu",
       "tags": [
         "peta",
@@ -5046,7 +5069,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Fictitious map entries to catch copyists; Agloe listed",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         },
         {
           "title": "Agloe, New York (Wikipedia)",
@@ -5054,7 +5077,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Agloe as fictitious copyright-trap hamlet on Esso/General Drafting maps",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -5072,7 +5095,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -5163,7 +5187,7 @@
     {
       "id": "atomic-clock",
       "title": "Jam atom",
-      "summary": "Sejak 1967 satu detik didefinisikan dari getaran atom sesium-133, bukan dari rotasi bumi. Jam atom terbaik kini begitu presisi sehingga bisa mendeteksi perbedaan laju waktu akibat beda ketinggian beberapa sentimeter.",
+      "summary": "Sejak 1967 satu detik didefinisikan dari getaran atom sesium-133. Jam atom terbaik kini begitu presisi sehingga pada 2021 peneliti bisa mengukur perbedaan laju waktu antara dua lapisan atom yang ketinggiannya hanya berselisih satu milimeter.",
       "category": "Teknologi",
       "tags": [
         "waktu",
@@ -5183,7 +5207,15 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Caesium-133 definition of the SI second; gravitational redshift measured over 1 mm",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
+        },
+        {
+          "title": "Second (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Second",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "supports": "1967 adoption of the caesium-133 definition of the second",
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -5203,7 +5235,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -5344,7 +5377,7 @@
     {
       "id": "the-scream",
       "title": "Langit merah dalam lukisan Jeritan",
-      "summary": "Edvard Munch menulis bahwa langit tiba-tiba berubah merah darah saat ia berjalan, pengalaman yang menjadi dasar lukisan Jeritan (1893). Sebagian peneliti mengaitkannya dengan senja merah setelah letusan Krakatau, yang lain menduga awan stratosfer atau murni ekspresi batin.",
+      "summary": "Edvard Munch menulis bahwa langit tiba-tiba berubah merah darah saat ia berjalan, pengalaman yang ia tuangkan dalam lukisan Jeritan. Versi pertamanya dibuat pada 1893. Ada yang mengaitkan langit itu dengan senja merah setelah letusan Krakatau atau dengan awan nakreus, tetapi dugaan Krakatau dibantah sebagian ahli.",
       "category": "Seni rupa",
       "tags": [
         "lukisan",
@@ -5364,7 +5397,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Munch's blood-red sky account, Krakatoa and nacreous-cloud explanations",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -5383,7 +5416,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -5623,7 +5657,7 @@
     {
       "id": "run-island",
       "title": "Pulau Run, ditukar dengan Manhattan",
-      "summary": "Pulau kecil di Kepulauan Banda ini pernah diperebutkan Inggris dan Belanda karena pala. Dalam Perjanjian Breda 1667, Inggris melepas klaimnya atas Run, sementara Belanda melepas klaim atas New Amsterdam, yang kemudian menjadi New York.",
+      "summary": "Pulau kecil di Kepulauan Banda ini pernah diperebutkan Inggris dan Belanda karena pala. Perjanjian Breda 1667 mengukuhkan keadaan seusai perang: Belanda memegang Run, sedangkan Inggris tetap memegang New Netherland dan Manhattan, yang sudah didudukinya sejak 1664.",
       "category": "Nusantara",
       "tags": [
         "rempah",
@@ -5645,7 +5679,15 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Banda island, Anglo-Dutch spice rivalry, Treaty of Breda ceding Run",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
+        },
+        {
+          "title": "Treaty of Breda (1667) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Breda_(1667)",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "supports": "The Dutch kept Run while the English kept New Netherland",
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -5664,7 +5706,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -5985,7 +6028,7 @@
     {
       "id": "mummy-brown",
       "title": "Cokelat mumi, cat dari mumi sungguhan",
-      "summary": "Pigmen cokelat yang populer di Eropa abad ke-16 sampai ke-19 dibuat dari mumi Mesir yang digiling. Konon pelukis Edward Burne-Jones mengubur tabung catnya setelah tahu bahan bakunya.",
+      "summary": "Pigmen cokelat yang populer di Eropa dari pertengahan abad ke-18 sampai abad ke-19 ini dibuat dari mumi Mesir. Konon pelukis Edward Burne-Jones mengubur tabung catnya di kebun pada 1881 setelah tahu bahan bakunya.",
       "category": "Warna",
       "tags": [
         "cokelat",
@@ -6005,7 +6048,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Pigment from Egyptian mummy flesh; Burne-Jones burying his tube in 1881",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -6024,13 +6067,14 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
       "id": "scheeles-green",
       "title": "Hijau Scheele, warna yang beracun",
-      "summary": "Pigmen hijau cerah ini mengandung arsen dan dipakai luas untuk kertas dinding, gaun, dan mainan pada abad ke-19. Di ruangan lembap, jamur bisa melepaskan uap arsen dari kertas dinding. Kertas dinding hijau sering dikaitkan dengan kematian Napoleon di Saint Helena, walau tidak terbukti.",
+      "summary": "Pigmen hijau cerah ini mengandung arsen dan dipakai untuk kertas dinding, pakaian, sampai mainan pada abad ke-19. Di ruangan lembap, jamur bisa mengubahnya menjadi gas arsen. Kamar Napoleon di Saint Helena juga bercat hijau, tetapi penyebab kematiannya umumnya diyakini kanker lambung.",
       "category": "Warna",
       "tags": [
         "hijau",
@@ -6050,7 +6094,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Arsenic copper pigment used in 19th-century wallpaper, clothing, toys; arsine from damp wallpaper",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -6068,7 +6112,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -6250,7 +6295,7 @@
     {
       "id": "mauveine",
       "title": "Mauve, warna dari obat yang gagal",
-      "summary": "Pada 1856 William Henry Perkin, 18 tahun, mencoba menyintesis kina dari ter batu bara. Ia gagal, tetapi mendapat endapan ungu yang mewarnai sutra. Mauveine menjadi pewarna sintetis pertama yang sukses dijual dan memicu industri kimia.",
+      "summary": "Pada 1856 William Henry Perkin, 18 tahun, mencoba menyintesis kina dari anilin. Ia gagal, tetapi hasilnya ternyata bisa menjadi pewarna ungu. Mauveine menjadi salah satu pewarna sintetis pertama yang diproduksi massal.",
       "category": "Warna",
       "tags": [
         "ungu",
@@ -6270,7 +6315,15 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Perkin's accidental 1856 discovery at 18 while attempting quinine; launched dye industry",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
+        },
+        {
+          "title": "William Henry Perkin (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "supports": "Perkin's failed quinine synthesis and mauveine as an early commercial synthetic dye made from aniline",
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -6287,7 +6340,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -6600,7 +6654,7 @@
     {
       "id": "variolation",
       "title": "Variolasi, vaksinasi sebelum vaksin",
-      "summary": "Jauh sebelum Edward Jenner memakai cacar sapi pada 1796, orang di Tiongkok, India, dan Kekaisaran Utsmani sudah menulari diri secara sengaja dengan cacar ringan agar kebal. Lady Mary Wortley Montagu membawa praktik ini ke Inggris.",
+      "summary": "Sebelum Edward Jenner memperkenalkan vaksin dari cacar sapi, orang di Tiongkok, Afrika, dan Kekaisaran Utsmani sudah sengaja menulari diri dengan cacar agar kebal. Lady Mary Wortley Montagu melihatnya di Konstantinopel dan meminta anaknya diinokulasi pada 1718. Praktik ini masuk ke Inggris pada 1720-an.",
       "category": "Kedokteran",
       "tags": [
         "cacar",
@@ -6620,7 +6674,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Pre-Jenner smallpox inoculation in China and Ottoman Empire; Montagu bringing it to England",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -6637,7 +6691,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -7020,7 +7075,7 @@
     {
       "id": "project-xanadu",
       "title": "Project Xanadu, web yang tak pernah jadi",
-      "summary": "Ted Nelson, yang menciptakan kata hypertext, memulai Project Xanadu pada 1960. Rancangannya punya tautan dua arah dan kutipan yang selalu tersambung ke sumber aslinya. Proyek ini hampir tak pernah rilis dan sering disebut proyek perangkat lunak terlama.",
+      "summary": "Ted Nelson, yang menciptakan kata hypertext, memulai Project Xanadu pada 1960. Ia membayangkan dokumen yang bisa disusun dari potongan dokumen lain. Versi yang belum lengkap baru dirilis pada 1998, dan majalah Wired menyebutnya proyek vaporware terlama dalam sejarah industri komputer.",
       "category": "Teknologi",
       "tags": [
         "hiperteks",
@@ -7040,7 +7095,15 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Ted Nelson's 1960 hypertext project, links from all endpoints, longest-running vaporware",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
+        },
+        {
+          "title": "Ted Nelson (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ted_Nelson",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "supports": "Nelson coined the term hypertext, published in 1965",
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -7056,7 +7119,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -7147,7 +7211,7 @@
     {
       "id": "dead-sea-scrolls",
       "title": "Gulungan Laut Mati",
-      "summary": "Mulai 1947 para penggembala dan arkeolog menemukan gulungan di gua-gua Qumran dekat Laut Mati. Gulungan ini berisi salinan teks Ibrani Alkitab yang lebih tua sekitar seribu tahun dari naskah lengkap yang dikenal sebelumnya.",
+      "summary": "Antara 1946 dan 1956 para penggembala Badui dan arkeolog menemukan gulungan di gua-gua Qumran dekat Laut Mati. Di dalamnya ada salinan teks Ibrani Alkitab yang lebih tua sekitar seribu tahun dari naskah yang dikenal sebelumnya.",
       "category": "Arkeologi",
       "tags": [
         "naskah",
@@ -7166,7 +7230,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Qumran cave finds by Bedouin and archaeologists; texts a millennium older",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -7186,13 +7250,14 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
       "id": "kryptos",
       "title": "Kryptos, patung sandi di halaman CIA",
-      "summary": "Patung karya Jim Sanborn di markas CIA, Langley, memuat empat bagian teks tersandi. Tiga bagian sudah dipecahkan pada akhir 1990-an, sedangkan bagian keempat, K4, masih menjadi teka-teki publik.",
+      "summary": "Patung karya Jim Sanborn di markas CIA, Langley, memuat empat bagian teks tersandi. Tiga bagian sudah dipecahkan pada akhir 1990-an. Pada 2025 dua jurnalis menemukan teks asli bagian keempat, K4, di arsip Sanborn, tetapi isinya belum diumumkan ke publik.",
       "category": "Misteri",
       "tags": [
         "sandi",
@@ -7212,7 +7277,7 @@
           "publisher": "Wikipedia",
           "kind": "encyclopedia",
           "supports": "Sanborn sculpture at CIA Langley, four messages, three solved 1990s",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-25"
         }
       ],
       "related_items": [
@@ -7227,7 +7292,8 @@
         "review_status": "needs_human_review",
         "sources_checked": true,
         "added_in": "0.2",
-        "sources_checked_by": "claude"
+        "sources_checked_by": "claude",
+        "summary_revised_on": "2026-12-25"
       }
     },
     {
@@ -22591,10 +22657,11 @@
       "to": "library-of-babel",
       "kind": "unexpected",
       "basis": "interpretive",
-      "reason": "Agloe adalah kota yang menjadi nyata karena tercetak di peta. Perpustakaan Babel memuat semua buku yang mungkin, termasuk yang palsu.",
+      "reason": "Agloe adalah nama karangan di peta yang belakangan dipakai sebuah pondok sungguhan. Perpustakaan Babel memuat semua buku yang mungkin, termasuk yang palsu.",
       "provenance": {
         "reason_written_by": "ai",
-        "review_status": "needs_human_review"
+        "review_status": "needs_human_review",
+        "reason_revised_on": "2026-12-25"
       }
     },
     {
@@ -22900,11 +22967,13 @@
       "to": "mandelbrot-set",
       "kind": "near",
       "basis": "sourced",
-      "reason": "Mandelbrot memakai panjang pantai Inggris untuk memperkenalkan dimensi fraktal, gagasan yang sama di balik himpunan namanya.",
+      "reason": "Mandelbrot memakai garis pantai Inggris untuk membahas dimensi fraktal. Bedanya, pantai dibentuk alam secara acak, sedangkan himpunan Mandelbrot lahir dari rumus yang diulang.",
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude",
+        "reason_revised_on": "2026-12-25"
       },
       "source_url": "https://en.wikipedia.org/wiki/Coastline_paradox"
     },
@@ -22986,11 +23055,13 @@
       "to": "geb",
       "kind": "near",
       "basis": "sourced",
-      "reason": "Gödel adalah satu dari tiga tokoh dalam judul buku Hofstadter, dan teoremanya menjadi tulang punggung buku itu.",
+      "reason": "Gödel adalah satu dari tiga tokoh dalam judul buku Hofstadter. Salah satu dialognya, tentang piringan hitam yang tak bisa diputar, menjadi perumpamaan untuk teorema ketaklengkapan.",
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude",
+        "reason_revised_on": "2026-12-25"
       },
       "source_url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach"
     },
@@ -23000,11 +23071,13 @@
       "to": "turing-machine",
       "kind": "near",
       "basis": "sourced",
-      "reason": "Turing merumuskan mesinnya untuk menjawab pertanyaan logika yang terkait langsung dengan hasil Gödel.",
+      "reason": "Pada 1930 Gödel menjawab dua dari tiga pertanyaan Hilbert tentang dasar matematika. Pertanyaan ketiga baru terjawab pada 1930-an, salah satunya lewat mesin Turing.",
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude",
+        "reason_revised_on": "2026-12-25"
       },
       "source_url": "https://en.wikipedia.org/wiki/Turing_machine"
     },
@@ -23851,10 +23924,11 @@
       "to": "voynich",
       "kind": "near",
       "basis": "interpretive",
-      "reason": "Dua teka-teki teks yang belum sepenuhnya terpecahkan dan punya komunitas pemecah amatir yang besar.",
+      "reason": "Naskah Voynich belum terbaca, dan isi bagian terakhir Kryptos belum diumumkan. Keduanya punya komunitas pemecah amatir yang besar.",
       "provenance": {
         "reason_written_by": "ai",
-        "review_status": "needs_human_review"
+        "review_status": "needs_human_review",
+        "reason_revised_on": "2026-12-25"
       }
     },
     {
@@ -23863,10 +23937,11 @@
       "to": "beale-ciphers",
       "kind": "near",
       "basis": "interpretive",
-      "reason": "Dua sandi terkenal yang belum terpecahkan dan menjadi obsesi publik.",
+      "reason": "Dua sandi terkenal yang lama menjadi obsesi publik, dan jawaban lengkapnya belum terbuka untuk umum.",
       "provenance": {
         "reason_written_by": "ai",
-        "review_status": "needs_human_review"
+        "review_status": "needs_human_review",
+        "reason_revised_on": "2026-12-25"
       }
     },
     {
@@ -25030,13 +25105,15 @@
       "to": "pliny-the-younger",
       "kind": "near",
       "basis": "sourced",
-      "reason": "Surat Plinius Muda adalah satu-satunya kesaksian tertulis langsung tentang letusan yang mengubur Pompeii.",
+      "reason": "Plinius Muda menyaksikan dari seberang teluk letusan Vesuvius yang mengubur Pompeii, lalu menuliskannya lebih dari dua puluh tahun kemudian.",
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude",
+        "reason_revised_on": "2026-12-25"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Pliny_the_Younger"
+      "source_url": "https://en.wikipedia.org/wiki/Pompeii"
     },
     {
       "id": "c313",
@@ -25746,10 +25823,11 @@
       "to": "minard-map",
       "kind": "unexpected",
       "basis": "interpretive",
-      "reason": "Napoleon muncul dua kali di rak ini: pawainya di peta Minard dan kertas dinding hijaunya di Saint Helena.",
+      "reason": "Napoleon muncul dua kali di rak ini: pawainya di peta Minard dan kamar hijaunya di Saint Helena.",
       "provenance": {
         "reason_written_by": "ai",
-        "review_status": "needs_human_review"
+        "review_status": "needs_human_review",
+        "reason_revised_on": "2026-12-25"
       }
     },
     {
@@ -26727,13 +26805,15 @@
       "to": "project-xanadu",
       "kind": "near",
       "basis": "sourced",
-      "reason": "Ted Nelson menyebut esai Vannevar Bush tentang memex sebagai salah satu inspirasinya.",
+      "reason": "Makalah Ted Nelson tahun 1965 yang memperkenalkan kata hypertext mengutip panjang gagasan memex dari Vannevar Bush.",
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "source_checked": false
+        "source_checked": true,
+        "source_checked_by": "claude",
+        "reason_revised_on": "2026-12-25"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Project_Xanadu"
+      "source_url": "https://en.wikipedia.org/wiki/Memex"
     },
     {
       "id": "c452",
@@ -27389,10 +27469,11 @@
       "to": "trap-streets",
       "kind": "unexpected",
       "basis": "interpretive",
-      "reason": "Agloe menjadi kota sungguhan secara kebetulan, serendipitas kartografi.",
+      "reason": "Nama Agloe dikarang untuk menjebak penjiplak, lalu dipakai sebuah pondok sungguhan, akhir yang tidak direncanakan pembuat petanya.",
       "provenance": {
         "reason_written_by": "ai",
-        "review_status": "needs_human_review"
+        "review_status": "needs_human_review",
+        "reason_revised_on": "2026-12-25"
       }
     },
     {
@@ -29105,11 +29186,12 @@
       "to": "trap-streets",
       "kind": "unexpected",
       "basis": "interpretive",
-      "reason": "Penyeberangan Abbey Road kini dilindungi negara karena sebuah foto, seperti Agloe menjadi nyata karena sebuah peta.",
+      "reason": "Penyeberangan Abbey Road kini dilindungi negara karena sebuah foto, dan nama Agloe dipakai sebuah pondok karena sebuah peta.",
       "provenance": {
         "reason_written_by": "ai",
         "review_status": "needs_human_review",
-        "added_in": "0.3"
+        "added_in": "0.3",
+        "reason_revised_on": "2026-12-25"
       }
     },
     {
